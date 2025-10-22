@@ -13,5 +13,7 @@ public class AxisBank extends BankInfo {
 		  A.saving();
 		  A.fixed();
 	      A.deposit();	  
+	      
+	      System.out.println("test");
 	}
 }
